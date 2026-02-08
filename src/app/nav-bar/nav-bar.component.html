@@ -1,0 +1,16 @@
+<mat-toolbar color="primary">
+    
+    <button [matMenuTriggerFor]="menu" mat-icon-button>
+        <mat-icon>menu</mat-icon>
+    </button>
+
+    <mat-menu #menu="matMenu">
+        <button mat-menu-item routerLink="/buttons">Buttons</button>
+    </mat-menu>
+
+    <span>Angular material demo</span>
+    <button mat-button routerLink="/buttons">Buttons</button>
+     <button mat-button routerLink="/form-inputs">Form Input</button>
+     <button mat-button routerLink="/cards">Cards</button>
+
+</mat-toolbar>
